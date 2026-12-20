@@ -1,0 +1,78 @@
+{
+  "modele": "pace-pro",
+  "octets": 201457,
+  "identifiant_local": 1774240110,
+  "format": "614A",
+  "avertissements": [],
+  "groupes_images": [
+    [
+      416,
+      416,
+      1
+    ],
+    [
+      315,
+      315,
+      1
+    ],
+    [
+      16,
+      23,
+      10
+    ],
+    [
+      60,
+      89,
+      10
+    ],
+    [
+      416,
+      416,
+      1
+    ],
+    [
+      28,
+      41,
+      10
+    ]
+  ],
+  "modes": [
+    [
+      "background",
+      "time.hour_high",
+      "time.hour_low",
+      "time.minute_high",
+      "time.minute_low",
+      "date.english.month",
+      "date.chinese.month",
+      "date.english.day",
+      "date.chinese.day",
+      "date.germany.month",
+      "date.germany.day",
+      "date.spanish.month",
+      "date.spanish.day",
+      "date.french.month",
+      "date.french.day",
+      "date.japanese.month",
+      "date.japanese.day",
+      "date.thai.month",
+      "date.thai.day",
+      "date.polish.month",
+      "date.polish.day",
+      "date.chinese_tw.month",
+      "date.chinese_tw.day",
+      "date.portugal.month",
+      "date.portugal.day",
+      "date.italian.month",
+      "date.italian.day",
+      "thumbnail"
+    ],
+    [
+      "background",
+      "time.hour_high",
+      "time.hour_low",
+      "time.minute_high",
+      "time.minute_low"
+    ]
+  ]
+}

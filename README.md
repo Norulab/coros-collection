@@ -1,0 +1,25 @@
+# Norulab • COROS PACE Pro
+
+Five free, editable [CorosLink](https://github.com/JunAkerBuilds/CorosLink) projects. Choose a ZIP below and import it as a watchface project in CorosLink. Select **PACE Pro** and verify the preview before transferring. These are community projects, not watch firmware or official COROS Store listings. Hardware transfer and display are unverified.
+
+![Active and always-on previews decoded from compiled files](preview.png)
+
+The active screen shows 24-hour time and month-day. The always-on view keeps the clock on a black field. Only numbers update.
+
+* [Quai 08](https://github.com/Norulab/coros-collection/releases/download/v1.0.0/quai-08-PACE-Pro.zip)
+* [Balise](https://github.com/Norulab/coros-collection/releases/download/v1.0.0/balise-PACE-Pro.zip)
+* [Magnétique](https://github.com/Norulab/coros-collection/releases/download/v1.0.0/magnetique-PACE-Pro.zip)
+* [Motel 59](https://github.com/Norulab/coros-collection/releases/download/v1.0.0/motel-59-PACE-Pro.zip)
+* [Ligne de fuite](https://github.com/Norulab/coros-collection/releases/download/v1.0.0/ligne-de-fuite-PACE-Pro.zip)
+
+## Rebuild and test
+
+Install Python 3, Pillow, Node and npm. Check out [CorosLink at cfadafa](https://github.com/JunAkerBuilds/CorosLink/tree/cfadafa5e3da80b122008eeb141528077f994778) and run `npm ci --ignore-scripts`, `node node_modules/electron/install.js`, then `npm run build:electron` in that checkout. Download the [PACE Pro SIMPLE reference](https://s3.coros.com/watchface_template/202609/1789710652UZBM120MSS6MZC6RQ7AC.zip) as SIMPLE.zip. From this directory run:
+
+```sh
+COROSLINK=/path/to/CorosLink TEMPLATE=/path/to/SIMPLE.zip sh build.sh
+```
+
+The build verifies the template hash. It uses the official template identifiers and language keys alongside original artwork, glyphs and layouts. It exports both 416 and 800 pixel resolutions, reopens each archive, checks the DAT and preview hashes and compiles locally. The verifier decodes the compiled bitmap blocks and tests the displayed time, midnight, leap-day date changes, layout bounds and always-on pixel coverage.
+
+Norulab code and drawings are under the MIT license. External tools and templates retain their own terms. [More watchfaces](https://norulab.com/en/watch-faces/).

@@ -1,3 +1,5 @@
+<a href="https://norulab.com/en/watch-faces/#atelier-15"><img src="https://norulab.com/assets/portfolio/norulab-studio.png" width="56" height="56" alt="Norulab"></a>
+
 # Norulab • COROS PACE Pro
 
 Five free, editable [CorosLink](https://github.com/JunAkerBuilds/CorosLink) projects. Choose a ZIP below and import it as a watchface project in CorosLink. Select **PACE Pro** and verify the preview before transferring. These are community projects, not watch firmware or official COROS Store listings. Hardware transfer and display are unverified.
@@ -23,3 +25,7 @@ COROSLINK=/path/to/CorosLink TEMPLATE=/path/to/SIMPLE.zip sh build.sh
 The build verifies the template hash. It uses the official template identifiers and language keys alongside original artwork, glyphs and layouts. It exports both 416 and 800 pixel resolutions, reopens each archive, checks the DAT and preview hashes and compiles locally. The verifier decodes the compiled bitmap blocks and tests the displayed time, midnight, leap-day date changes, layout bounds and always-on pixel coverage.
 
 Norulab code and drawings are under the MIT license. External tools and templates retain their own terms. [More watchfaces](https://norulab.com/en/watch-faces/).
+
+## More from Norulab
+
+[Explore the Atelier collection](https://norulab.com/en/watch-faces/#atelier-15) or [ask about a custom design for a sports watch](https://norulab.com/en/watch-faces/#watch-face-licensing).

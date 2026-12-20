@@ -6,6 +6,8 @@ Five free, editable [CorosLink](https://github.com/JunAkerBuilds/CorosLink) proj
 
 ![Active and always-on previews decoded from compiled files](preview.png)
 
+[Installation guide and downloads](https://norulab.com/en/watch-faces/#atelier-coros) · [Français](https://norulab.com/fr/cadrans/#atelier-coros) · [Español](https://norulab.com/es/esferas/#atelier-coros) · [Català](https://norulab.com/ca/esferes/#atelier-coros)
+
 The active screen shows 24-hour time and month-day. The always-on view keeps the clock on a black field. Only numbers update.
 
 * [Quai 08](https://github.com/Norulab/coros-collection/releases/download/v1.0.0/quai-08-PACE-Pro.zip)

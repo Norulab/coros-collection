@@ -2,6 +2,8 @@
 
 # Norulab • COROS PACE Pro
 
+[简体中文安装指南](README.zh-CN.md)
+
 Five free, editable [CorosLink](https://github.com/JunAkerBuilds/CorosLink) projects. Choose a ZIP below and import it as a watchface project in CorosLink. Select **PACE Pro** and verify the preview before transferring. These are community projects, not watch firmware or official COROS Store listings. Hardware transfer and display are unverified.
 
 ![Active and always-on previews decoded from compiled files](preview.png)
@@ -15,6 +17,8 @@ The active screen shows 24-hour time and month-day. The always-on view keeps the
 * [Magnétique](https://github.com/Norulab/coros-collection/releases/download/v1.0.0/magnetique-PACE-Pro.zip)
 * [Motel 59](https://github.com/Norulab/coros-collection/releases/download/v1.0.0/motel-59-PACE-Pro.zip)
 * [Ligne de fuite](https://github.com/Norulab/coros-collection/releases/download/v1.0.0/ligne-de-fuite-PACE-Pro.zip)
+
+[Rivage · Crique Azur on CorosLink](https://watchfaces.coroslink.com/face/rivage-crique-azur-2b96202c-bf3e-4cab-b775-dcab29774b59)
 
 ## Rebuild and test
 

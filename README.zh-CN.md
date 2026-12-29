@@ -19,3 +19,9 @@ Norulab 为 PACE Pro 设计了五款免费、可编辑的 [CorosLink](https://gi
 * [Ligne de fuite](https://github.com/Norulab/coros-collection/releases/download/v1.0.0/ligne-de-fuite-PACE-Pro.zip)
 
 [更多作品 · CorosLink 上的 Rivage](https://watchfaces.coroslink.com/face/rivage-crique-azur-2b96202c-bf3e-4cab-b775-dcab29774b59) · [构建与许可说明（英文）](README.md#rebuild-and-test)
+
+## Garmin 和 Wear OS 版本
+
+Garmin 免费表盘：[Magnétique](https://norulab.com/garmin-watch-faces/magnetique/) · [Motel 59](https://norulab.com/garmin-watch-faces/motel-59/) · [Ligne de fuite](https://norulab.com/garmin-watch-faces/ligne-de-fuite/)
+
+[查看十款 Garmin 付费表盘的价格](https://norulab.com/en/watch-faces/#atelier-garmin) · [按 Garmin 手表型号筛选](https://norulab.com/en/watch-faces/garmin-collection/#finder) · [Wear OS 版 Papier](https://norulab.com/en/watch-faces/papier-wear-os/)

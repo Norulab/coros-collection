@@ -2,7 +2,7 @@
 
 # Norulab • COROS PACE Pro
 
-[简体中文安装指南](README.zh-CN.md)
+[简体中文安装指南](README.zh-CN.md) · [Français](README.fr.md) · [Español](README.es.md) · [Català](README.ca.md)
 
 Five free, editable [CorosLink](https://github.com/JunAkerBuilds/CorosLink) projects. Choose a ZIP below and import it as a watchface project in CorosLink. Select **PACE Pro** and verify the preview before transferring. These are community projects, not watch firmware or official COROS Store listings. Hardware transfer and display are unverified.
 
